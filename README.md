@@ -6,7 +6,7 @@ and train their teams so they can move fast on their own.
 
 ### 🏆 Achievements
 - **OneAI Hackathon** by PASHA & Speridian: Winner
-- **Mustaqbil Hackathon 2026**: Winner
+- **Mustaqbil Hackathon 2026**: Runners Up
 
 ### What I build
 - **Multi-tenant platforms** with clean data isolation
