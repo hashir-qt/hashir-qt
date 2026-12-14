@@ -22,11 +22,19 @@ I'm addicted to solving problems, and building products is how I solve them. I h
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="33%" valign="top"><b>🛍️ Quinn</b><br/><sub>Multi-tenant AI commerce platform on WhatsApp for e-commerce brands. Grew out of an agent handling ~30K conversations a month for one brand.</sub></td>
+    <td width="33%" valign="top"><b>🍽️ EasyOrder</b><br/><sub>AI food ordering agent on WhatsApp for a multi-restaurant marketplace in Karachi. Area to menu to cart to confirmed order.</sub></td>
+    <td width="33%" valign="top"><b>🎬 ReelVision</b><br/><sub>MCP connector that lets Claude and ChatGPT watch reels from a link. Live at <a href="https://reels.hashirfiles.com">reels.hashirfiles.com</a></sub></td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top"><b>🧑‍💼 AI HR Platform</b><br/><sub>Five agents built on the Claude Agent SDK, FastAPI and Next.js, with a human approval step before anything ships.</sub></td>
+    <td valign="top"><b>🎓 UBIT Portal</b><br/><sub>University portal web app for UBIT, University of Karachi.</sub></td>
+  </tr>
+</table>
+
 <div align="center">
-
-<img src="assets/projects.svg" width="100%" alt="Projects: Quinn, EasyOrder, ReelVision, AI HR Platform, UBIT Portal" />
-
-<br/>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
