@@ -25,7 +25,6 @@ I'm addicted to solving problems, and building products is how I solve them. I h
 <table>
   <tr>
     <td width="33%" valign="top"><b>🛍️ Quinn</b><br/><sub>Multi-tenant AI commerce platform on WhatsApp for e-commerce brands. Grew out of an agent handling ~30K conversations a month for one brand.</sub></td>
-    <td width="33%" valign="top"><b>🍽️ EasyOrder</b><br/><sub>AI food ordering agent on WhatsApp for a multi-restaurant marketplace in Karachi. Area to menu to cart to confirmed order.</sub></td>
     <td width="33%" valign="top"><b>🎬 ReelVision</b><br/><sub>MCP connector that lets Claude and ChatGPT watch reels from a link. Live at <a href="https://reels.hashirfiles.com">reels.hashirfiles.com</a></sub></td>
   </tr>
   <tr>
